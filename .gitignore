@@ -1,0 +1,280 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# VS Code related
+.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android related
+**/android/**/gradle-wrapper.jar
+**/android/.gradle
+**/android/captures/
+**/android/gradlew
+**/android/gradlew.bat
+**/android/local.properties
+**/android/**/GeneratedPluginRegistrant.java
+**/android/key.properties
+*.jks
+
+# iOS related
+**/ios/**/Podfile.lock
+**/ios/**/DerivedData/
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/FlutterUploadSymbols.framework
+**/ios/Flutter/ServiceDefinitions.json
+**/ios/ServiceDefinitions.json
+*.xcworkspace
+*.xcuserstate
+**/ios/Pods/
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+*.xcuserdatad
+*/xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist
+*/xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist
+
+# macOS related
+**/macos/**/GeneratedPluginRegistrant.swift
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+*.xcuserdatad
+*/xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist
+*/xcuserdatad/xcdebugger/Breakpoints_v2.xcbkptlist
+
+# Coverage
+coverage/
+
+# Windows related
+*.exe
+*.dll
+*.dylib
+*.heapsnapshot
+*.js.mem
+*.msc
+
+# Linux related
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.a
+*.lib
+*.so
+*.so.*
+*.app
+*.dSYM.zip
+*.dSYM
+~/
+
+# Web related
+.web/
+**/web/
+
+# File system related
+.directory
+.Trash-*
+.fuse_hidden*
+.nfs*
+
+# C++ related
+CMakeLists.txt
+cmake_install.cmake
+compile_commands.json
+*.o
+*.tmp
+*.lo
+
+# Android Studio and Eclipse
+.project
+.classpath
+.settings
+.metadata
+*.tmp
+*.bak
+local.properties
+.project
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.project
+.metadata
+bin/
+*.sublime-workspace
+.AppleDouble
+.LSOverride
+Icon
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# VS Code
+.vscode/
+.history/
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.project
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.project
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+
+# Eclipse
+.project
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.project
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file
+flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Generated files
+.gen_solutions/
+.gen_cpp/
+.gen_rc/
+Generated/
+Generated/
